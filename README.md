@@ -23,8 +23,10 @@ Total roll: 12
 
 💻 Compile and Run:
 
-gcc dice_roller.c -o dice  
+```bash
+gcc -x c dice-roll -o dice
 ./dice
+```
 
 ---
 
